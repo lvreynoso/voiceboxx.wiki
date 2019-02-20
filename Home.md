@@ -1,4 +1,4 @@
-# Welcome to the voicebox wiki!
+# Welcome to the voiceboxx wiki!
 
 ## Helpful links/photos
 
